@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Document</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #f3f4f6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+    .container {
+        border: 2px solid black;
+      background-color: #ffffff;
+      padding: 1.5rem;
+      border-radius: 0.1rem;
+      max-width: calc(100% - 200px); /* Ensures 100px margin on both sides */
+      width: 40rem; /* Keeps content readable */
+      box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+      margin: 0 400px; /* Sets left and right margin to 100px */
+    }
+    .header img {
+      height: 6rem;
+      margin: 0px 25px;
+    }
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1rem;
+    }
+    .table th, .table td {
+      border: 1px solid #d1d5db;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    .table th {
+      background-color: #f9fafb;
+      font-weight: bold;
+    }
+    @media print {
+      @page {
+        size: A4; /* Ensures A4 size */
+        margin: 1cm; /* Adjust margins as needed */
+      }
+
+      body {
+        background-color: white !important;
+        width: 21cm; /* A4 width */
+        height: 29.7cm; /* A4 height */
+      }
+
+      .container {
+        width: 100%;
+        max-width: 18cm; /* Ensures content fits within print margins */
+        margin: auto;
+        box-shadow: none;
+        border: none; /* Optional: Remove borders for a clean print */
+        padding: 1cm; /* Adjust spacing */
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    
+    <div class="text-center mb-4" style="margin-top:15px">
+        <p class="text-base"><b>महाराष्ट्र शासन राजपत्र असाधारण भाग एक-ए-नियम उप-विभाग, मे ३, २०२२/वैशाख १३, शके १९४४</b></p>
+    </div>
+  
+    <div class="header flex justify-between items-center mb-3">
+      <img alt="Government Emblem" src="maharaj.jpg"/>
+      <img alt="Logo" src="independance.jpg"/>
+    </div>
+    
+    <div class="text-center mb-3">
+      <p class="text-base font-bold mb-1">नमुना क</p>
+      <p class="text-base mb-2">[   नियम २५ (ग) पहा   ]</p>
+      <p class="text-base mb-2">(महाराष्ट्र महानगरपालिका अधिनियमाचे कलम २४४)</p>
+    </div>
+
+    <div class="mb-3">
+      <p class="text-base font-semibold">परवाना क्रमांक:<span>...................</span></p>
+    </div>
+
+    <div class="mb-4">
+      <p class="text-base" style="margin-left: 80px;"> मेसर्स.............................................................................................................................................................................</p>
+      <p class="text-base">राहणार..............................................................................यांना,याद्वारे.................................................................................................</p>
+      <p class="text-base">................................पासून .....................................................................................................पर्यतच्या कालावधीसाठी महाराष्ट्र</p>
+      <p class="text-base">महानगरपालिका (आकाश-चिन्हे  व जाहिरात प्रदर्शित करण्याचे नियमन व नियंत्रण) नियम, २०२२ च्या तरतुदींच्या </p>
+        <p class="text-base">अनुपालन करण्याच्या अधिनतेने, खाली तपशिलवार दिल्याप्रमाणे आकाश चिन्ह उभारण्यास प्राधिकार दिले आहेत:-</p>
+    </div>
+
+    <table class="table">
+      <thead>
+        <tr>
+          <th rowspan="2">आकाश-चिन्हाचे स्वरूप</th>
+          <th rowspan="2">आकाश-चिन्हाचे ठिकाण</th>
+          <th rowspan="2">आकाश-चिन्हाचा आकार व क्षेत्र</th>
+          <th colspan="2">प्रदर्शनाचा कालावधी</th> <!-- Merged header for two sub-columns -->
+        </tr>
+        <tr>
+          <th>पासून</th>
+          <th>पर्यंत</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+        </tr>
+        <tr>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+          <td class="h-10"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="mb-4">
+      <p class="text-base" style="margin-left: 60px;">अर्जदाराने महानगरपालिकेने विहितकेलेल्या दराने चलन</p>
+      <p class="text-base mb-1">क्रमांक...................................................................दिनांक.................../..................../२०................. द्वारे </p>
+      <p class="text-base mb-1">रुपये..............................................................................................इतके शुल्क प्रदान केले आहे.</p>
+    </div>
+
+    <div class="mb-4" style="margin-top: 35px;">
+      <p class="text-base"> दिनांक:- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  /     </p>
+    </div>
+   
+    <div class="text-right">
+      <p class="text-base font-semibold">सक्षम प्राधिकारी</p>
+      <p class="text-base">महानगरपालिका</p>
+    </div>
+  </div>
+  
+</body>
+</html>
