@@ -25,7 +25,6 @@ public class eFaqApplication
 	public static void main(String[] args) 
 	{
 		SpringApplication.run(eFaqApplication.class, args);
-		logger.info("Appliation is Started in EFAQ .......................");
 
 	}
 
