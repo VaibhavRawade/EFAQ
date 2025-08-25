@@ -17,7 +17,7 @@ import io.swagger.v3.oas.annotations.servers.Server;
 @PropertySource("classpath:commonmessages.properties")
 @OpenAPIDefinition(info = @Info(title = "EFAQ API Documentation",version = "v1", description = "This API allows users to manage efaq registrations and related services. Please use the JWT token for authorization." ),
 servers = {
-		@Server(url = "https://testefaqapi.pmc.gov.in", description = "Production Server") })
+		@Server(url = "https://testefaq.pmc.gov.in", description = "Production Server") })
 @SecurityScheme(name = "bearerAuth", type = SecuritySchemeType.HTTP, scheme = "bearer", bearerFormat = "JWT", description = "Enter 'Bearer ' [space] and then your token in the input below. Example: 'Bearer my-token'")
 @SpringBootApplication
 public class eFaqApplication 
