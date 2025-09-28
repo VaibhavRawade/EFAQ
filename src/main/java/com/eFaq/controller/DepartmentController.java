@@ -165,7 +165,9 @@ public class DepartmentController {
 		}
 	}
 	
-	@GetMapping("/Quetions/{id}")
+	//@GetMapping("/Quetions/{id}")
+
+	@GetMapping("/questions/{id}")
 	public ResponseEntity<CustomResponse<Map<String, Object>>> getQuetions(@PathVariable Integer id)
 	{
 	    try
