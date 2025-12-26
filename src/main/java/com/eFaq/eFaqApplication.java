@@ -26,6 +26,7 @@ public class eFaqApplication
 	{
 		SpringApplication.run(eFaqApplication.class, args);
 		System.out.println("added data");
+		System.out.println("What is status");
 	}
 
 }
