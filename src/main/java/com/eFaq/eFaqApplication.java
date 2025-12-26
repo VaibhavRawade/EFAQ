@@ -25,7 +25,7 @@ public class eFaqApplication
 	public static void main(String[] args) 
 	{
 		SpringApplication.run(eFaqApplication.class, args);
-
+		System.out.println("added data");
 	}
 
 }
